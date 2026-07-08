@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rakib Uddin — HR & Youth Development | AHRS Academy BD</title>
+<meta name="description" content="Rakib Uddin — HR Officer, Training & Development professional, and founder of AHRS Academy BD, a Youth, HR & Leadership Development Academy in Bangladesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0E2340;
+    --ink-soft:#1B3358;
+    --gold:#C79A3D;
+    --gold-soft:#E4C27A;
+    --parchment:#F6F3EC;
+    --charcoal:#22262B;
+    --slate:#3E5C82;
+    --white:#FFFFFF;
+    --line:rgba(14,35,64,0.12);
+    --shadow: 0 20px 50px -25px rgba(14,35,64,0.35);
+    --radius: 14px;
+    --maxw: 1120px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--parchment);
+    color:var(--charcoal);
+    font-family:'Work Sans', sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Fraunces', serif;
+    color:var(--ink);
+    margin:0 0 0.4em 0;
+    font-weight:600;
+    letter-spacing:-0.01em;
+  }
+  .mono{font-family:'IBM Plex Mono', monospace;}
+  a{color:var(--slate); text-decoration:none;}
+  a:hover{color:var(--gold);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--gold); outline-offset:3px;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 28px;}
+  section{padding:96px 0;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    text-transform:uppercase;
+    letter-spacing:0.14em;
+    font-size:12.5px;
+    color:var(--gold);
+    font-weight:500;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:14px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:26px; height:1.5px;
+    background:var(--gold);
+    display:inline-block;
+  }
+  p.lead{font-size:17.5px; color:var(--ink-soft); max-width:640px;}
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(246,243,236,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav.wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    padding-top:16px; padding-bottom:16px;
+  }
+  .brand{display:flex; align-items:center; gap:10px; font-family:'Fraunces',serif; font-weight:600; color:var(--ink); font-size:19px;}
+  .navlinks{display:flex; gap:28px; align-items:center;}
+  .navlinks a{font-size:14.5px; color:var(--ink-soft); font-weight:500;}
+  .navlinks a.cta{
+    background:var(--ink); color:var(--white); padding:9px 18px; border-radius:30px;
+  }
+  .navlinks a.cta:hover{background:var(--gold); color:var(--ink);}
+  #menuBtn{display:none; background:none; border:none; cursor:pointer;}
+  #menuBtn span{display:block; width:22px; height:2px; background:var(--ink); margin:5px 0;}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:90px 0 60px 0; position:relative; overflow:hidden;}
+  .hero .wrap{display:grid; grid-template-columns:1.15fr 0.85fr; gap:52px; align-items:center;}
+  .hero h1{font-size:clamp(38px,5vw,58px); line-height:1.03;}
+  .hero .role{font-size:18px; color:var(--slate); font-weight:500; margin-bottom:18px;}
+  .hero .summary{color:var(--ink-soft); font-size:16.5px; max-width:520px; margin-bottom:30px;}
+  .btnrow{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:13px 24px; border-radius:30px; font-size:14.5px; font-weight:600;
+    border:1.5px solid var(--ink); transition:all .2s ease;
+  }
+  .btn.primary{background:var(--ink); color:var(--white);}
+  .btn.primary:hover{background:var(--gold); border-color:var(--gold); color:var(--ink);}
+  .btn.ghost{background:transparent; color:var(--ink);}
+  .btn.ghost:hover{background:var(--ink); color:var(--white);}
+
+  .photo-frame{position:relative; justify-self:center;}
+  .photo-frame .ring{
+    position:absolute; inset:-14px; border:1.5px solid var(--gold-soft); border-radius:50%;
+  }
+  .photo-frame img{
+    width:280px; height:280px; object-fit:cover; border-radius:50%;
+    box-shadow:var(--shadow); border:5px solid var(--white);
+  }
+  .growth-mark{position:absolute; right:-18px; bottom:-8px; background:var(--white); border-radius:50%; box-shadow:var(--shadow); padding:12px;}
+
+  .bars-decor rect{fill:var(--gold);}
+  .bars-decor .arrow{stroke:var(--ink); stroke-width:3; fill:none; stroke-linecap:round; stroke-linejoin:round;}
+
+  /* ---------- STATS STRIP ---------- */
+  .stats{
+    background:var(--ink); color:var(--white); padding:44px 0;
+  }
+  .stats .wrap{display:grid; grid-template-columns:repeat(4,1fr); gap:20px; text-align:center;}
+  .stats .num{font-family:'IBM Plex Mono',monospace; font-size:clamp(24px,3vw,34px); color:var(--gold-soft); font-weight:500;}
+  .stats .label{font-size:12.5px; letter-spacing:0.03em; color:#C9D3E0; margin-top:6px;}
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start;}
+  .pillbox{display:flex; flex-wrap:wrap; gap:9px; margin-top:10px;}
+  .pill{
+    background:var(--white); border:1px solid var(--line); color:var(--ink-soft);
+    padding:7px 14px; border-radius:20px; font-size:13.2px; font-weight:500;
+  }
+
+  /* ---------- TIMELINE ---------- */
+  .timeline{position:relative; margin-top:40px; padding-left:34px;}
+  .timeline::before{
+    content:""; position:absolute; left:6px; top:6px; bottom:6px; width:2px;
+    background:linear-gradient(var(--gold), var(--ink) 85%);
+  }
+  .titem{position:relative; padding-bottom:46px;}
+  .titem:last-child{padding-bottom:0;}
+  .titem::before{
+    content:""; position:absolute; left:-34px; top:4px; width:14px; height:14px; border-radius:50%;
+    background:var(--white); border:3px solid var(--gold);
+  }
+  .titem .when{font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--slate); margin-bottom:4px; display:block;}
+  .titem h3{font-size:20px; margin-bottom:2px;}
+  .titem .org{font-size:14.5px; color:var(--gold); font-weight:600; margin-bottom:10px; display:block;}
+  .titem ul{margin:0; padding-left:18px; color:var(--ink-soft); font-size:15px;}
+  .titem li{margin-bottom:6px;}
+
+  /* ---------- CARDS / GRIDS ---------- */
+  .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
+  .card{
+    background:var(--white); border:1px solid var(--line); border-radius:var(--radius);
+    padding:22px 24px;
+  }
+  .card h4{font-size:16.5px; margin-bottom:8px;}
+  .card p{font-size:14.5px; color:var(--ink-soft); margin:0;}
+  .badge{
+    background:var(--parchment); border:1px solid var(--line); border-radius:10px;
+    padding:14px 16px; font-size:13.8px; color:var(--ink-soft); font-weight:500;
+  }
+  .badge b{color:var(--ink); display:block; font-family:'Fraunces',serif; font-weight:600; font-size:15px; margin-bottom:2px;}
+
+  /* ---------- ACADEMY SECTION ---------- */
+  #academy{background:var(--ink); color:#DCE3EE; position:relative;}
+  #academy .eyebrow{color:var(--gold-soft);}
+  #academy .eyebrow::before{background:var(--gold-soft);}
+  #academy h2, #academy h3{color:var(--white);}
+  .academy-head{display:flex; align-items:center; gap:26px; margin-bottom:8px; flex-wrap:wrap;}
+  .academy-head img{width:88px; height:88px; border-radius:16px; background:var(--white); padding:6px;}
+  .academy-head .full{font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:#9FB0C9;}
+  .tagline{font-family:'Fraunces',serif; font-style:italic; font-size:22px; color:var(--gold-soft); margin:22px 0 8px;}
+  .position-tag{
+    display:inline-block; border:1px solid rgba(228,194,122,0.5); color:var(--gold-soft);
+    padding:5px 14px; border-radius:20px; font-size:12.5px; font-family:'IBM Plex Mono',monospace; margin-bottom:10px;
+  }
+  .mission-quote{
+    border-left:3px solid var(--gold); padding-left:22px; margin:34px 0; font-size:19px;
+    font-family:'Fraunces',serif; color:#EDF0F5; line-height:1.5;
+  }
+  .mission-quote .en{font-family:'Work Sans',sans-serif; font-size:14px; color:#9FB0C9; margin-top:10px; font-style:normal;}
+  .values-row{display:flex; flex-wrap:wrap; gap:10px; margin-top:16px;}
+  .value-chip{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14);
+    padding:7px 14px; border-radius:20px; font-size:13px; color:#DCE3EE;
+  }
+  .audience-row{display:flex; flex-wrap:wrap; gap:9px; margin-top:14px;}
+  .audience-row span{
+    font-size:12.8px; background:rgba(199,154,61,0.14); color:var(--gold-soft);
+    padding:6px 12px; border-radius:16px; border:1px solid rgba(199,154,61,0.3);
+  }
+  .subhead-row{display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-top:64px; margin-bottom:6px;}
+  .course-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:22px;}
+  .course-cat{
+    background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.12);
+    border-radius:12px; padding:20px 20px;
+  }
+  .course-cat .cathead{
+    font-family:'IBM Plex Mono',monospace; font-size:11.5px; letter-spacing:0.06em; text-transform:uppercase;
+    color:var(--gold-soft); margin-bottom:12px;
+  }
+  .course-cat ul{margin:0; padding:0; list-style:none;}
+  .course-cat li{
+    font-size:14px; color:#DCE3EE; padding:7px 0; border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+  .course-cat li:last-child{border-bottom:none;}
+  .services-row{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:20px;}
+  .service-pill{
+    background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.12);
+    padding:12px 16px; border-radius:10px; font-size:13.8px; color:#DCE3EE; text-align:center;
+  }
+
+  /* ---------- CONTACT ---------- */
+  #contact{background:var(--parchment);}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:34px;}
+  .contact-card{
+    background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:26px;
+  }
+  .contact-card .eyebrow{margin-bottom:16px;}
+  .contact-line{display:flex; justify-content:space-between; font-size:14.5px; padding:9px 0; border-bottom:1px dashed var(--line);}
+  .contact-line:last-child{border-bottom:none;}
+  .contact-line span:first-child{color:var(--ink-soft);}
+  .contact-line a, .contact-line b{color:var(--ink); font-weight:600;}
+
+  footer{padding:34px 0; text-align:center; font-size:13px; color:var(--slate); border-top:1px solid var(--line);}
+
+  [data-reveal]{opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease;}
+  [data-reveal].in{opacity:1; transform:translateY(0);}
+
+  @media (max-width:880px){
+    .hero .wrap{grid-template-columns:1fr; text-align:center;}
+    .hero .summary{margin-left:auto; margin-right:auto;}
+    .btnrow{justify-content:center;}
+    .photo-frame{order:-1; margin-bottom:10px;}
+    .stats .wrap{grid-template-columns:repeat(2,1fr); gap:26px;}
+    .about-grid, .grid2{grid-template-columns:1fr;}
+    .grid3, .course-grid, .services-row{grid-template-columns:1fr 1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .navlinks{position:fixed; top:64px; left:0; right:0; background:var(--parchment); flex-direction:column; padding:18px 28px; border-bottom:1px solid var(--line); display:none;}
+    .navlinks.open{display:flex;}
+    #menuBtn{display:block;}
+    .academy-head{flex-direction:column; text-align:center;}
+  }
+  @media (max-width:560px){
+    .grid3, .course-grid, .services-row{grid-template-columns:1fr;}
+    section{padding:64px 0;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    [data-reveal]{opacity:1; transform:none; transition:none;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <div class="brand">Rakib Uddin</div>
+    <button id="menuBtn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <div class="navlinks" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#academy">AHRS Academy</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact" class="cta">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">HR &amp; Youth Development Professional</div>
+      <h1>Rakib Uddin</h1>
+      <div class="role">HR Officer · Training &amp; Development · Founder, AHRS Academy BD</div>
+      <p class="summary">Development professional with 3+ years driving beneficiary recruitment, employer engagement and job placement outcomes across NGO and skills-development projects — now building AHRS Academy BD to prepare Bangladesh's youth for employment, leadership and life.</p>
+      <div class="btnrow">
+        <a class="btn primary" href="mailto:hrrakibudinad7@gmail.com">Email Me</a>
+        <a class="btn ghost" href="tel:+8801610931895">Call Me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/rakib-uddin-a06315398" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <div class="ring"></div>
+      <img src="assets/rakib-headshot.png" alt="Portrait of Rakib Uddin">
+      <div class="growth-mark">
+        <svg class="bars-decor" width="54" height="40" viewBox="0 0 54 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="24" width="7" height="14" rx="1.5"></rect>
+          <rect x="14" y="16" width="7" height="22" rx="1.5"></rect>
+          <rect x="26" y="8" width="7" height="30" rx="1.5"></rect>
+          <path class="arrow" d="M36 20 L50 4 M50 4 H41 M50 4 V13"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div>
+      <div class="num">3+</div>
+      <div class="label">YEARS OF EXPERIENCE</div>
+    </div>
+    <div>
+      <div class="num">1,559</div>
+      <div class="label">ON-SPOT PLACEMENTS</div>
+    </div>
+    <div>
+      <div class="num">39</div>
+      <div class="label">PARTNER COMPANIES ENGAGED</div>
+    </div>
+    <div>
+      <div class="num">18,000+</div>
+      <div class="label">CANDIDATE REGISTRATIONS DRIVEN</div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div data-reveal>
+      <div class="eyebrow">About</div>
+      <h2>People-focused, data-informed.</h2>
+      <p class="lead">Three-plus years across NGO, skills-development and social-enterprise projects — recruiting beneficiaries, building employer pipelines and coordinating national-scale career expos. Currently completing a PGDHRM at the Bangladesh Institute of Management (2026) alongside a Data Analytics bootcamp, with training in Safeguarding and Diversity, Equity &amp; Inclusion.</p>
+    </div>
+    <div data-reveal>
+      <div class="eyebrow">Core Competencies</div>
+      <div class="pillbox">
+        <span class="pill">Employer &amp; Industry Partner Engagement</span>
+        <span class="pill">Recruitment &amp; Candidate Sourcing</span>
+        <span class="pill">Job Fair &amp; Event Coordination</span>
+        <span class="pill">Gender-Inclusive Youth Programming</span>
+        <span class="pill">Labor Market Alignment</span>
+        <span class="pill">Beneficiary Outreach</span>
+        <span class="pill">Stakeholder Relations</span>
+        <span class="pill">Conflict Resolution &amp; Grievance Management</span>
+        <span class="pill">MS 365 · Power BI</span>
+        <span class="pill">AI Prompt Engineering</span>
+        <span class="pill">Documentation &amp; Compliance</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" style="background:var(--white); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="eyebrow">Career Path</div>
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="titem" data-reveal>
+        <span class="when">MAY 2026</span>
+        <h3>Organizing Committee Associate &amp; Team Lead</h3>
+        <span class="org">Career Expo 2026, by BRAC Career Hub — Operations &amp; Employer Management</span>
+        <ul>
+          <li>Led a 35-member volunteer operations team, driving 18,000+ candidate registrations through campus and digital outreach.</li>
+          <li>Managed employer relations and on-site operations for 34 partner companies, contributing to 1,559 on-the-spot job placements.</li>
+        </ul>
+      </div>
+      <div class="titem" data-reveal>
+        <span class="when">APRIL 2024 – NOVEMBER 2025</span>
+        <h3>Marketing Associate</h3>
+        <span class="org">BRAC Institute of Skills Development — UNICEF Project</span>
+        <ul>
+          <li>Led candidate recruitment and screening for 300+ program applicants using labor-market-aligned selection criteria.</li>
+          <li>Built an employer/partner outreach pipeline connecting 480+ trained beneficiaries to enrollment and placement, lifting conversion by 30%.</li>
+          <li>Designed and delivered capacity-building sessions for 350+ beneficiaries, tracking learning outcomes.</li>
+          <li>Organized the Youth Career Expo (Career Hub × BRAC, Jan 2025) — multi-institution employer outreach and 480+ beneficiary follow-ups.</li>
+        </ul>
+      </div>
+      <div class="titem" data-reveal>
+        <span class="when">DECEMBER 2023 – MAY 2024</span>
+        <h3>HR &amp; Admin Intern</h3>
+        <span class="org">Youth School for Social Entrepreneurs (YSSE)</span>
+        <ul>
+          <li>Screened and shortlisted 100+ applications using structured, needs-based criteria.</li>
+          <li>Coordinated 30+ virtual stakeholder interviews — scheduling, communication and panel logistics.</li>
+          <li>Maintained HR documentation and onboarding records per organizational procedure.</li>
+        </ul>
+      </div>
+      <div class="titem" data-reveal>
+        <span class="when">FEBRUARY 2022 – DECEMBER 2023</span>
+        <h3>Program Coordinator &amp; Beneficiary Relations Liaison</h3>
+        <span class="org">Harbour IT &amp; Training Institute</span>
+        <ul>
+          <li>Supervised 12 program cycles (300+ participants); managed field scheduling and placement-readiness tracking.</li>
+          <li>Facilitated grievance handling and conflict resolution for a safe, inclusive program environment.</li>
+          <li>Coordinated onboarding for new intakes, sustaining an 85% on-time completion rate.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Foundation</div>
+    <h2>Education</h2>
+    <div class="grid2" data-reveal>
+      <div class="badge"><b>PGDHRM</b>Bangladesh Institute of Management (BIM) · 2026 — In Progress</div>
+      <div class="badge"><b>M.A., Islamic Studies</b>University of Chittagong · CGPA 3.05/4.00</div>
+      <div class="badge"><b>B.A., Islamic Studies</b>University of Chittagong · CGPA 2.82/4.00</div>
+      <div class="badge"><b>Alim (HSC), Science</b>Baitus Sharaf Adarsha Kamil Madrasah · GPA 4.56/5.00 — 2017</div>
+    </div>
+
+    <div class="subhead-row" style="color:var(--ink); margin-top:64px;">
+      <h2 style="margin:0;">Certifications &amp; Training</h2>
+    </div>
+    <div class="grid3" data-reveal style="margin-top:20px;">
+      <div class="card"><h4>Soft Skills Training</h4><p>USAID BIJOYEE Project, by JAAGO Foundation — Oct 2024</p></div>
+      <div class="card"><h4>Prompt Engineering &amp; AI Workflow Agent</h4><p>Grameenphone Academy</p></div>
+      <div class="card"><h4>Safeguarding</h4><p>BRAC</p></div>
+      <div class="card"><h4>Diversity, Equity &amp; Inclusion</h4><p>By ADP, via Coursera</p></div>
+      <div class="card"><h4>Job Readiness Training</h4><p>Career Hub, powered by BRAC — Oct 2024</p></div>
+      <div class="card"><h4>Labor Law Masterclass</h4><p>Lead Academy — Bangladesh Labor Law &amp; Compliance</p></div>
+      <div class="card"><h4>Public Speaking &amp; Debate Workshop</h4><p>CUDS, University of Chittagong — 2022</p></div>
+      <div class="card"><h4>Data Analytics Bootcamp</h4><p>DATA360 — in progress</p></div>
+      <div class="card"><h4>Fire Extinguishing &amp; Civil Defense</h4><p>Hathazari Fire Service — Jan 2022</p></div>
+    </div>
+
+    <div class="subhead-row" style="color:var(--ink); margin-top:64px;">
+      <h2 style="margin:0;">Leadership &amp; Community</h2>
+    </div>
+    <div class="grid2" data-reveal style="margin-top:20px;">
+      <div class="card">
+        <h4>Advisor &amp; Youth Skill Development Trainer</h4>
+        <p><b style="color:var(--gold);">One Man Army</b> — CSR &amp; Youth Development · 2024–Present<br>Leads CSR and disaster-relief initiatives; oversees the "Next 2.0 &amp; Career Compass" youth development series for underserved communities.</p>
+      </div>
+      <div class="card">
+        <h4>Organizing Secretary</h4>
+        <p><b style="color:var(--gold);">KANIKA</b> — Health &amp; Civil Defense · 2020–2021 Cohort<br>Directed community health-awareness initiatives and safety workshops; managed end-to-end stakeholder coordination.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="academy">
+  <div class="wrap">
+    <div class="eyebrow">Founded by Rakib Uddin</div>
+    <div class="academy-head" data-reveal>
+      <img src="assets/ahrs-logo.png" alt="AHRS Academy BD logo">
+      <div class="name">
+        <h2>AHRS ACADEMY BD</h2>
+        <div class="full">Aspiring Human Readiness &amp; Success Academy</div>
+      </div>
+    </div>
+    <div class="position-tag" data-reveal>Youth, HR &amp; Leadership Development Academy</div>
+    <p class="tagline" data-reveal>"Empowering Youth, Enriching Futures."</p>
+    <p class="lead" style="color:#C9D3E0; max-width:680px;" data-reveal>A Youth &amp; Professional Development Academy delivering practical Soft Skills, Employability Skills, HR Competencies and Leadership Development training to Bangladesh's students, job-seekers and young professionals.</p>
+
+    <div class="mission-quote" data-reveal>
+      "স্কিলস তৈরি করে সুযোগ, নেতৃত্ব তৈরি করে প্রভাব।" — Skills Create Opportunities, Leadership Creates Impact.
+      <div class="en">Mission: to build the knowledge, skills, leadership and confidence of Bangladesh's youth — preparing them for employment, entrepreneurship and social leadership, not just a job.</div>
+    </div>
+
+    <div class="grid2" data-reveal style="margin-top:10px;">
+      <div>
+        <div class="eyebrow" style="color:var(--gold-soft);">Vision</div>
+        <p style="color:#DCE3EE; font-size:15px; max-width:460px;">To be one of Bangladesh's most trusted Youth, HR &amp; Leadership Development academies — building future-ready human capital through the union of skill, values and leadership.</p>
+      </div>
+      <div>
+        <div class="eyebrow" style="color:var(--gold-soft);">Core Values</div>
+        <div class="values-row">
+          <span class="value-chip">Integrity</span>
+          <span class="value-chip">Excellence</span>
+          <span class="value-chip">Lifelong Learning</span>
+          <span class="value-chip">Innovation</span>
+          <span class="value-chip">Inclusivity</span>
+          <span class="value-chip">Empowerment</span>
+          <span class="value-chip">Collaboration</span>
+          <span class="value-chip">Social Impact</span>
+        </div>
+      </div>
+    </div>
+
+    <div data-reveal style="margin-top:44px;">
+      <div class="eyebrow" style="color:var(--gold-soft);">Who We Serve</div>
+      <div class="audience-row">
+        <span>University Students</span><span>College Students</span><span>Fresh Graduates</span>
+        <span>Job Seekers</span><span>Young Professionals</span><span>NGO Professionals</span>
+        <span>HR Aspirants</span><span>Youth Leaders</span><span>Women &amp; Girls</span>
+        <span>Volunteers</span><span>Aspiring Trainers</span><span>Entrepreneurs</span>
+        <span>Institutions</span><span>NGOs</span><span>Corporates</span>
+      </div>
+    </div>
+
+    <div id="courses" class="subhead-row" data-reveal>
+      <h2 style="margin:0;">Courses &amp; Training</h2>
+    </div>
+    <div class="course-grid" data-reveal>
+      <div class="course-cat">
+        <div class="cathead">Communication &amp; Presence</div>
+        <ul>
+          <li>Public Speaking &amp; Presentation Skills</li>
+          <li>Communication Skills (Professional &amp; Interpersonal)</li>
+          <li>Confidence Building &amp; Personality Development</li>
+          <li>Emotional Intelligence (EQ)</li>
+        </ul>
+      </div>
+      <div class="course-cat">
+        <div class="cathead">Career &amp; Employability</div>
+        <ul>
+          <li>Career Readiness &amp; Employability Skills</li>
+          <li>CV Writing &amp; LinkedIn Optimization</li>
+          <li>Interview Preparation &amp; Mock Interview</li>
+          <li>Digital Career Skills</li>
+        </ul>
+      </div>
+      <div class="course-cat">
+        <div class="cathead">Leadership &amp; Impact</div>
+        <ul>
+          <li>Leadership &amp; Team Building</li>
+          <li>Women Leadership &amp; Empowerment</li>
+          <li>Youth Leadership &amp; Community Engagement</li>
+          <li>Trainer Development (Train the Trainer)</li>
+        </ul>
+      </div>
+      <div class="course-cat">
+        <div class="cathead">Workplace &amp; HR Skills</div>
+        <ul>
+          <li>Human Resource Fundamentals</li>
+          <li>Workplace Ethics &amp; Professionalism</li>
+          <li>Time Management &amp; Productivity</li>
+          <li>Project Management Fundamentals</li>
+        </ul>
+      </div>
+      <div class="course-cat">
+        <div class="cathead">Thinking &amp; Technology</div>
+        <ul>
+          <li>Critical Thinking &amp; Problem Solving</li>
+          <li>AI Productivity for Students &amp; Professionals</li>
+        </ul>
+      </div>
+      <div class="course-cat">
+        <div class="cathead">Sector &amp; Social</div>
+        <ul>
+          <li>Volunteer Management &amp; NGO Career Prep</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="subhead-row" data-reveal>
+      <h2 style="margin:0;">Services</h2>
+    </div>
+    <div class="services-row" data-reveal>
+      <div class="service-pill">Soft Skills Training</div>
+      <div class="service-pill">Corporate &amp; Institutional Training</div>
+      <div class="service-pill">Career Counseling</div>
+      <div class="service-pill">HR Consultancy <span style="color:#9FB0C9;">(future service)</span></div>
+      <div class="service-pill">University Workshops</div>
+      <div class="service-pill">NGO Capacity Building</div>
+      <div class="service-pill">Leadership Bootcamps</div>
+      <div class="service-pill">Trainer Certification Programs</div>
+      <div class="service-pill">Personal Branding &amp; LinkedIn Mentoring</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Get In Touch</div>
+    <h2>Let's connect.</h2>
+    <p class="lead">Open to HR, Training &amp; Development roles, and to partnerships for AHRS Academy BD — workshops, corporate training, or NGO capacity-building.</p>
+    <div class="contact-grid">
+      <div class="contact-card" data-reveal>
+        <div class="eyebrow">Rakib Uddin</div>
+        <div class="contact-line"><span>Email</span><a href="mailto:hrrakibudinad7@gmail.com">hrrakibudinad7@gmail.com</a></div>
+        <div class="contact-line"><span>Phone</span><a href="tel:+8801610931895">01610931895</a></div>
+        <div class="contact-line"><span>Location</span><b>Noya Bazar, Halishahar Road, Chattogram</b></div>
+        <div class="contact-line"><span>LinkedIn</span><a href="https://www.linkedin.com/in/rakib-uddin-a06315398" target="_blank" rel="noopener">rakib-uddin-a06315398</a></div>
+      </div>
+      <div class="contact-card" data-reveal>
+        <div class="eyebrow">AHRS Academy BD</div>
+        <div class="contact-line"><span>Enquiries</span><a href="mailto:hrrakibudinad7@gmail.com">hrrakibudinad7@gmail.com</a></div>
+        <div class="contact-line"><span>Phone</span><a href="tel:+8801610931895">01610931895</a></div>
+        <div class="contact-line"><span>Based in</span><b>Chattogram, Bangladesh</b></div>
+        <div class="contact-line"><span>Focus</span><b>Youth, HR &amp; Leadership Development</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; <span id="year"></span> Rakib Uddin · AHRS Academy BD. Built with care for Bangladesh's next generation.
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>
